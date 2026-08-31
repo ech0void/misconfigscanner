@@ -5,7 +5,7 @@
 
 ## 🎯 **Haqqında**
 
-**Misconfiguration Scanner** - Web server, SSL/TLS, Database, Cloud, Container və Network konfiqurasiyalarında olan security misconfiguration-ləri avtomatik aşkarlayan Python tool-u.
+**Misconfiguration Scanner** - Web server, SSL/TLS, Database, Cloud, Container və Network konfiqurasiyalarında olan security misconfiguration-ləri avtomatik aşkarlayan Python tool-u..
 
 ## ⚡ **Xüsusiyyətlər**
 
